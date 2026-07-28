@@ -4,24 +4,26 @@
 
 **Chase K**
 
-> How can a state act under pressure without becoming programmable by its adversary—or unaccountable to itself?
+> National security is the governance of asymmetric knowledge and authorized force under irreducible uncertainty.
 
 *Black Calculus* is a philosophical investigation of cryptology, intelligence, espionage, warfare, and national security as expressions of one underlying problem: how legitimate action remains possible under uncertainty, deception, and adversarial pressure.
 
-Its central thesis is:
+Its governing question is:
 
-> National security is the governance of asymmetric knowledge and authorized force under irreducible uncertainty.
+> How can a state act under pressure without becoming programmable by its adversary—or unaccountable to itself?
 
-The manuscript proceeds through eight Books:
+## Architecture
 
-1. **The Veil** — What can be known?
-2. **The Key** — What can be trusted?
-3. **The Signal** — What should be believed?
-4. **The Mask** — Who is acting?
-5. **The Game** — What will the adversary do?
-6. **The Sword** — What changes when force enters?
-7. **The Warrant** — What may legitimately be done?
-8. **Daylight** — How can secret power remain governed?
+| Book | Domain | Central question |
+|---|---|---|
+| I. **The Veil** | Knowledge | What can be known? |
+| II. **The Key** | Trust | What can be trusted? |
+| III. **The Signal** | Belief | What should be believed? |
+| IV. **The Mask** | Identity | Who is really acting? |
+| V. **The Game** | Strategy | What will the adversary do? |
+| VI. **The Sword** | Force | What changes when force enters? |
+| VII. **The Warrant** | Legitimacy | What may legitimately be done? |
+| VIII. **Daylight** | Institutional design | How can secret power remain governed? |
 
 The sequence forms the argument:
 
@@ -29,9 +31,16 @@ The sequence forms the argument:
 knowledge → trust → belief → identity → strategy → force → legitimacy → institutional design
 ```
 
+## Read the project
+
+- [Preface — canonical working draft](manuscript/00-front-matter/01-preface.md)
+- [Master outline — eight Books and forty chapters](manuscript/00-master-outline.md)
+- [Book Constitution](BOOK_CONSTITUTION.md)
+- [Editorial Standard](EDITORIAL_STANDARD.md)
+
 ## Manuscript status
 
-This repository contains the public working manuscript. Draft text, structure, terminology, and conclusions remain subject to revision.
+This repository contains the public working manuscript. Draft text, structure, terminology, and conclusions remain subject to revision. Material claims are distinguished during drafting as **FACT**, **INFERENCE**, **DOCTRINE**, or **SPECULATION**.
 
 ## Author
 
@@ -39,4 +48,4 @@ Written by **Chase K**. Repository maintained by [chasebryan](https://github.com
 
 ## Rights
 
-Copyright © 2026 Chase K. All rights reserved.
+Copyright © 2026 Chase K. All rights reserved. This work is publicly readable but is not released under an open-content license.
