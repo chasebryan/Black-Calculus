@@ -33,6 +33,7 @@ knowledge → trust → belief → identity → strategy → force → legitimac
 
 ## Read the project
 
+- [Chapter 1 — The Adversarial World](manuscript/01-the-veil/01-the-adversarial-world.md)
 - [Preface — canonical working draft](manuscript/00-front-matter/01-preface.md)
 - [Master outline — eight Books and forty chapters](manuscript/00-master-outline.md)
 - [Book Constitution](BOOK_CONSTITUTION.md)
